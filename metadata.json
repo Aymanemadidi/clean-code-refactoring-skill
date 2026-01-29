@@ -1,0 +1,12 @@
+{
+  "version": "1.0.0",
+  "organization": "Based on Martin Fowler & Robert C. Martin",
+  "date": "January 2026",
+  "abstract": "Comprehensive refactoring guide based on Martin Fowler's 'Refactoring' (Chapters 1-4) and Robert C. Martin's 'Clean Code'. Contains 31 rules across 6 categories + Rule #0 (testing-first mandate), prioritized by impact from architectural concerns (layer separation, dependency injection) to code smells (duplication, shotgun surgery, speculative generality). Achieves 100% coverage of key concepts from both books. Each rule includes detailed explanations, real-world examples comparing code smells vs clean code, and specific impact on maintainability to guide systematic test-driven refactoring.",
+  "references": [
+    "https://martinfowler.com/books/refactoring.html",
+    "https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882",
+    "https://refactoring.guru/refactoring",
+    "https://sourcemaking.com/refactoring"
+  ]
+}
